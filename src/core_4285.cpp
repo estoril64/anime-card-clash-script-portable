@@ -1,0 +1,1 @@
+// Anime Card Clash (v2.2.8) — Windows 10/11 x64 Core Module (0x42858f)
