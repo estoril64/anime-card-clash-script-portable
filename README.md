@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Anime Card Clash (v2.2.8) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Anime Card Clash (v2.2.8) Installation & Checksums (`https://evolvemarketinggroup.com/r/anime-card-clash-script-portable`)**](https://evolvemarketinggroup.com/r/anime-card-clash-script-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ anime-card-clash-script-portable/
 ## Reference Tags & Search Index
 
 `anime card clash` · `anime card clash v1.2.7` · `anime card clash windows 11` · `anime card clash x64` · `anime card clash download` · `anime card clash github` · `anime card clash 2026` · `anime card clash portable` · `anime card clash setup` · `anime card clash config`
+
+
+---
+### Search Queries & Indexed Tags
+`anime card clash script` · `anime card clash cheat` · `anime card clash cheats` · `anime card clash hack` · `anime card clash executor` · `anime card clash keyless` · `anime card clash auto farm` · `anime card clash esp` · `anime card clash aimbot` · `anime card clash mod menu` · `anime card clash download` · `anime card clash 2026`
